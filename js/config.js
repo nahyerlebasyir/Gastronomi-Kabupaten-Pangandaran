@@ -21,4 +21,4 @@ window.PROYEK = {
 
 /* Sumber data dari Google Sheets (tab Gastronomi dan tab Lokasi, diterbitkan sebagai CSV).
    Isi kedua tautan di bawah satu kali. Jika dikosongkan, website memakai js/data.js. */
-window.SUMBER_DATA = { gastronomi: "", lokasi: "" };
+window.SUMBER_DATA = { gastronomi: "https://docs.google.com/spreadsheets/d/e/2PACX-1vRvwGvgiYZefMHwHylY9tiIxV0xz5iXnGmknpMFSVCD5bQzNUUrhB6florRfGZ9lNkX_ZMDmaPsf-m_/pub?gid=1857283597&single=true&output=csv", lokasi: "https://docs.google.com/spreadsheets/d/e/2PACX-1vRvwGvgiYZefMHwHylY9tiIxV0xz5iXnGmknpMFSVCD5bQzNUUrhB6florRfGZ9lNkX_ZMDmaPsf-m_/pub?gid=1216271460&single=true&output=csv" };
